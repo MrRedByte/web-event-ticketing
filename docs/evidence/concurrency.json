@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-14T12:04:11.113Z",
+  "experiment": "CON — concurrency and consistency",
+  "result": "PASS",
+  "oneSeat": {
+    "eventId": 1,
+    "contenders": 20,
+    "winners": 1,
+    "rejected": 19,
+    "activeAllocations": 1,
+    "heldReservations": 1,
+    "tickets": 0,
+    "elapsedMs": 209,
+    "winnerReservationId": 1
+  },
+  "expiryRace": {
+    "reservationId": 1,
+    "confirmationStatus": 409,
+    "confirmationCode": "HOLD_EXPIRED",
+    "reservationStatus": "EXPIRED",
+    "activeAllocations": 0,
+    "tickets": 0,
+    "auditActions": [
+      "reservation.held",
+      "reservation.expired",
+      "payment.succeeded",
+      "payment.refunded"
+    ],
+    "rebookStatus": 201
+  }
+}

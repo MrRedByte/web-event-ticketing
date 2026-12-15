@@ -1,0 +1,220 @@
+{
+  "generatedAt": "2026-12-14T12:04:12.356Z",
+  "experiment": "AUD — auditability and reconstruction",
+  "result": "PASS",
+  "reservationId": 1,
+  "reservationStatus": "CANCELLED",
+  "paymentRef": "ch_9afdbb371c719a48",
+  "tickets": [
+    {
+      "id": 1,
+      "code": "TKT-F92DB6FA3487",
+      "status": "cancelled",
+      "issuedAt": "2026-12-14T12:04:12.280Z",
+      "cancelledAt": "2026-12-14T12:04:12.303Z",
+      "event": {
+        "id": 1,
+        "title": "AUD lifecycle event",
+        "startsAt": "2026-12-21T12:04:12.198Z",
+        "venue": "National Stadium"
+      },
+      "seat": {
+        "id": 1,
+        "label": "R1-S001-001",
+        "ring": 1
+      },
+      "reservationId": 1
+    }
+  ],
+  "actions": [
+    "reservation.held",
+    "payment.succeeded",
+    "reservation.confirmed",
+    "ticket.issued",
+    "reservation.cancelled",
+    "ticket.cancelled"
+  ],
+  "timeline": {
+    "reservation": {
+      "id": 1,
+      "userId": 2,
+      "status": "CANCELLED",
+      "ring": 1,
+      "quantity": 1,
+      "unitPrice": 10000,
+      "totalPrice": 10000,
+      "currency": "RON",
+      "holdExpiresAt": "2026-12-14T12:05:12.237Z",
+      "confirmedAt": "2026-12-14T12:04:12.276Z",
+      "cancelledAt": "2026-12-14T12:04:12.303Z",
+      "paymentRef": "ch_9afdbb371c719a48",
+      "createdAt": "2026-12-14T12:04:12.238Z",
+      "event": {
+        "id": 1,
+        "title": "AUD lifecycle event",
+        "startsAt": "2026-12-21T12:04:12.198Z",
+        "status": "published",
+        "venue": "National Stadium"
+      },
+      "user": {
+        "id": 2,
+        "name": "Audited Member",
+        "email": "audit-script-member-3ce22236@example.test",
+        "tier": "REGULAR"
+      },
+      "seats": []
+    },
+    "tickets": [
+      {
+        "id": 1,
+        "code": "TKT-F92DB6FA3487",
+        "status": "cancelled",
+        "issuedAt": "2026-12-14T12:04:12.280Z",
+        "cancelledAt": "2026-12-14T12:04:12.303Z",
+        "event": {
+          "id": 1,
+          "title": "AUD lifecycle event",
+          "startsAt": "2026-12-21T12:04:12.198Z",
+          "venue": "National Stadium"
+        },
+        "seat": {
+          "id": 1,
+          "label": "R1-S001-001",
+          "ring": 1
+        },
+        "reservationId": 1
+      }
+    ],
+    "events": [
+      {
+        "id": 5,
+        "actorId": 2,
+        "actorRole": "user",
+        "actor": {
+          "id": 2,
+          "name": "Audited Member",
+          "email": "audit-script-member-3ce22236@example.test"
+        },
+        "action": "reservation.held",
+        "entityType": "reservation",
+        "entityId": 1,
+        "reservationId": 1,
+        "outcome": "success",
+        "details": {
+          "eventId": 1,
+          "ring": 1,
+          "quantity": 1,
+          "seatIds": [
+            1
+          ],
+          "totalPrice": 10000,
+          "currency": "RON",
+          "holdExpiresAt": "2026-12-14T12:05:12.237Z"
+        },
+        "createdAt": "2026-12-14T12:04:12.242Z"
+      },
+      {
+        "id": 6,
+        "actorId": 2,
+        "actorRole": "user",
+        "actor": {
+          "id": 2,
+          "name": "Audited Member",
+          "email": "audit-script-member-3ce22236@example.test"
+        },
+        "action": "payment.succeeded",
+        "entityType": "reservation",
+        "entityId": 1,
+        "reservationId": 1,
+        "outcome": "success",
+        "details": {
+          "chargeId": "ch_9afdbb371c719a48",
+          "amount": 10000,
+          "currency": "RON"
+        },
+        "createdAt": "2026-12-14T12:04:12.282Z"
+      },
+      {
+        "id": 7,
+        "actorId": 2,
+        "actorRole": "user",
+        "actor": {
+          "id": 2,
+          "name": "Audited Member",
+          "email": "audit-script-member-3ce22236@example.test"
+        },
+        "action": "reservation.confirmed",
+        "entityType": "reservation",
+        "entityId": 1,
+        "reservationId": 1,
+        "outcome": "success",
+        "details": {
+          "seatIds": [
+            1
+          ]
+        },
+        "createdAt": "2026-12-14T12:04:12.283Z"
+      },
+      {
+        "id": 8,
+        "actorId": 2,
+        "actorRole": "user",
+        "actor": {
+          "id": 2,
+          "name": "Audited Member",
+          "email": "audit-script-member-3ce22236@example.test"
+        },
+        "action": "ticket.issued",
+        "entityType": "ticket",
+        "entityId": 1,
+        "reservationId": 1,
+        "outcome": "success",
+        "details": {
+          "code": "TKT-F92DB6FA3487",
+          "seatId": 1
+        },
+        "createdAt": "2026-12-14T12:04:12.284Z"
+      },
+      {
+        "id": 9,
+        "actorId": 2,
+        "actorRole": "user",
+        "actor": {
+          "id": 2,
+          "name": "Audited Member",
+          "email": "audit-script-member-3ce22236@example.test"
+        },
+        "action": "reservation.cancelled",
+        "entityType": "reservation",
+        "entityId": 1,
+        "reservationId": 1,
+        "outcome": "success",
+        "details": {
+          "from": "CONFIRMED",
+          "byAdmin": false
+        },
+        "createdAt": "2026-12-14T12:04:12.309Z"
+      },
+      {
+        "id": 10,
+        "actorId": 2,
+        "actorRole": "user",
+        "actor": {
+          "id": 2,
+          "name": "Audited Member",
+          "email": "audit-script-member-3ce22236@example.test"
+        },
+        "action": "ticket.cancelled",
+        "entityType": "ticket",
+        "entityId": 1,
+        "reservationId": 1,
+        "outcome": "success",
+        "details": {
+          "code": "TKT-F92DB6FA3487",
+          "seatId": 1
+        },
+        "createdAt": "2026-12-14T12:04:12.310Z"
+      }
+    ]
+  }
+}
